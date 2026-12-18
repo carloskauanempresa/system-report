@@ -17,3 +17,6 @@ ip -br a
 
 echo "==== Uptime ===="
 uptime
+
+echo "==== Hostname ===="
+hostname
